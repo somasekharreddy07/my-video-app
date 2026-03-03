@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple WebRTC Call</title>
+    <style>
+        video { width: 45%; background: #222; margin: 10px; border-radius: 10px; }
+        #controls { margin: 20px; }
+    </style>
+</head>
+<body>
+    <h1>1-on-1 Video Call</h1>
+    <div id="controls">
+        <input type="text" id="roomInput" placeholder="Enter Room Name">
+        <button onclick="joinRoom()">Join Call</button>
+    </div>
+    
+    <div>
+        <video id="localVideo" autoplay muted playsinline></video>
+        <video id="remoteVideo" autoplay playsinline></video>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
